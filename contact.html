@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Contactez la MIA-Cameroun pour toute question sur nos programmes de formation en Intelligence Artificielle.">
+    <title>Contact | MIA-Cameroun</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- EmailJS SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-brand">
+                <img src="logo.jpeg" alt="Logo MIA-Cameroun">
+                <div class="brand-text">
+                    <span class="name">MIA-Cameroun</span>
+                    <span class="sub">Maison de l'IA</span>
+                </div>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Accueil</a>
+                <a href="a-propos.html">À propos</a>
+                <a href="programmes.html">Programmes</a>
+                <a href="contact.html" class="active">Contact</a>
+            </div>
+            <button class="hamburger" onclick="document.getElementById('navLinks').classList.toggle('active')">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+    <div class="tri-stripe tri-fixed">
+        <div class="g"></div>
+        <div class="r"></div>
+        <div class="y"></div>
+    </div>
+
+    <!-- Banner -->
+    <section class="page-banner">
+        <h1>Contactez-nous</h1>
+        <p>Nous sommes à votre écoute pour toute question ou demande d'information</p>
+    </section>
+    <div class="tri-stripe">
+        <div class="g"></div>
+        <div class="r"></div>
+        <div class="y"></div>
+    </div>
+
+    <!-- Contact -->
+    <section class="section">
+        <div class="container">
+            <div class="contact-grid">
+
+                <!-- Panel Info -->
+                <div class="contact-panel">
+                    <h3>Nos Coordonnées</h3>
+                    <div class="c-item">
+                        <div class="ico">📍</div>
+                        <div>
+                            <h4>Adresse</h4>
+                            <p>Quartier Bastos, Yaoundé<br>Cameroun</p>
+                        </div>
+                    </div>
+                    <div class="c-item">
+                        <div class="ico">📧</div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>contact@mia-cameroun.cm</p>
+                        </div>
+                    </div>
+                    <div class="c-item">
+                        <div class="ico">📞</div>
+                        <div>
+                            <h4>Téléphone</h4>
+                            <p>+237 6XX XXX XXX</p>
+                        </div>
+                    </div>
+                    <div class="c-item">
+                        <div class="ico">🕐</div>
+                        <div>
+                            <h4>Horaires</h4>
+                            <p>Lun - Ven : 8h00 - 17h00<br>Sam : 9h00 - 13h00</p>
+                        </div>
+                    </div>
+                    <div class="socials">
+                        <a href="#">f</a>
+                        <a href="#">𝕏</a>
+                        <a href="#">in</a>
+                        <a href="#">▶</a>
+                    </div>
+                </div>
+
+                <!-- Formulaire -->
+                <div class="contact-form">
+                    <h3>Envoyez-nous un message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="from_name">Nom complet *</label>
+                            <input type="text" id="from_name" name="from_name" placeholder="Entrez votre nom" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="reply_to">Adresse email *</label>
+                            <input type="email" id="reply_to" name="reply_to" placeholder="Entrez votre email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" placeholder="Écrivez votre message ici..."
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-gold btn-full" id="submitBtn">
+                            Envoyer le message
+                        </button>
+                    </form>
+                    <div id="successMsg" class="alert-success">
+                        ✅ Votre message a été envoyé avec succès ! Nous vous répondrons dans les plus brefs délais.
+                    </div>
+                    <div id="errorMsg" class="alert-error">
+                        ❌ Erreur lors de l'envoi. Veuillez réessayer ou nous contacter directement par email.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="logo.jpeg" alt="MIA-Cameroun">
+                    <p>La Maison de l'Intelligence Artificielle du Cameroun — promouvoir l'innovation et former les
+                        talents de demain.</p>
+                </div>
+                <div>
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="a-propos.html">À propos</a></li>
+                        <li><a href="programmes.html">Programmes</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Programmes</h4>
+                    <ul>
+                        <li><a href="programmes.html">Formation IA</a></li>
+                        <li><a href="programmes.html">Ateliers pratiques</a></li>
+                        <li><a href="programmes.html">Événements</a></li>
+                        <li><a href="programmes.html">Hackathons</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Newsletter</h4>
+                    <p style="font-size:.85rem;margin-bottom:10px;">Recevez nos dernières actualités</p>
+                    <div class="footer-nl">
+                        <input type="email" placeholder="Votre adresse email">
+                        <button class="btn btn-gold btn-full" style="padding:11px;font-size:.85rem;">S'abonner</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="tri-mini"><span></span><span></span><span></span></div>
+                <p>&copy; 2026 MIA-Cameroun — Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // ============================================
+        // CONFIGURATION EMAILJS
+        // ============================================
+        const EMAILJS_PUBLIC_KEY = 'VOTRE_PUBLIC_KEY';
+        const EMAILJS_SERVICE_ID = 'VOTRE_SERVICE_ID';
+        const EMAILJS_TEMPLATE_ID = 'VOTRE_TEMPLATE_ID';
+
+        emailjs.init(EMAILJS_PUBLIC_KEY);
+
+        document.getElementById('contactForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            const btn = document.getElementById('submitBtn');
+            const originalText = btn.textContent;
+            btn.textContent = 'Envoi en cours...';
+            btn.disabled = true;
+            btn.style.opacity = '0.7';
+
+            const templateParams = {
+                from_name: document.getElementById('from_name').value,
+                reply_to: document.getElementById('reply_to').value,
+                message: document.getElementById('message').value,
+            };
+
+            emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, templateParams)
+                .then(function () {
+                    document.getElementById('contactForm').style.display = 'none';
+                    document.getElementById('successMsg').style.display = 'block';
+                    document.getElementById('errorMsg').style.display = 'none';
+                })
+                .catch(function (error) {
+                    console.error('EmailJS Error:', error);
+                    document.getElementById('errorMsg').style.display = 'block';
+                    btn.textContent = originalText;
+                    btn.disabled = false;
+                    btn.style.opacity = '1';
+                });
+        });
+    </script>
+
+</body>
+
+</html>
